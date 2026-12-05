@@ -31,7 +31,7 @@ import matplotlib.pyplot as plt
 
 # specify the quadrature method 
 # (eval_gauss_quad, eval_composite_trap, eval_composite_simpsons)
-method = eval_composite_simpsons
+method = eval_gauss_quad
 
 # interval of integration [a,b]
 a = 0.1; b = 2.

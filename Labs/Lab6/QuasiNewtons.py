@@ -40,7 +40,7 @@ def driver():
     
     t = time.time()
     for j in range(50):
-      [xstar,ier,its] =  Newton(x0,tol,Nmax)
+      [xstar,ier,its] =  Newton(x0,Nmax,tol)
     elapsed = time.time()-t
     print(xstar)
     # print('Newton: the error message reads:',ier) 
